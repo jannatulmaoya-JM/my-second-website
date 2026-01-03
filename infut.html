@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Form</title>
+    <link rel="icon" type="image/png" href="images/domain.png">
+    <style>
+        /* .content {
+            text-align: center;
+        } */
+    </style>
+</head>
+
+<body>
+
+    <div class="content">
+        <h1>Input Form</h1>
+
+        <form action="">
+
+            <label for="username">Name:</label><br>
+            <input type="text" id="username" name="username" placeholder="your full name" required>
+            <br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="write your email" required>
+            <br><br>
+
+            <label for="contact">Contact:</label><br>
+            <input type="text" id="contact" name="contact" placeholder="your valid contact" pattern="[0-9]{11}"
+                required>
+            <br><br>
+
+            <label for="father">Father Name:</label><br>
+            <input type="text" id="father" name="father-name" placeholder="your father name" required>
+            <br><br>
+
+            <label for="mother">Mother Name:</label><br>
+            <input type="text" id="mother" name="mother-name" placeholder="your mother name" required>
+            <br><br>
+
+            <label for="country">Country:</label><br>
+            <select id="country" name="country" required>
+                <option value="">Select country</option>
+                <option value="bangladesh">Bangladesh</option>
+                <option value="india">India</option>
+                <option value="uk">United Kingdom</option>
+                <option value="canada">Canada</option>
+                <option value="iran">Iran</option>
+            </select>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male" required> Male
+            <input type="radio" name="gender" value="female" required> Female
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <label>Relation:</label><br>
+            <input type="radio" name="relation" value="married" required> Married
+            <input type="radio" name="relation" value="unmarried" required> Unmarried
+            <br><br>
+
+            <label for="query">Do you agree?</label><br>
+            <input type="checkbox" id="query" name="query" required>
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
